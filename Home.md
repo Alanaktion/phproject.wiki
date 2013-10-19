@@ -1,4 +1,4 @@
-Welcome to the FreeProject wiki!
+Welcome to the OpenProject wiki!
 
 ### Project Goals
 * Simple project management
